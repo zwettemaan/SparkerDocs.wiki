@@ -2,6 +2,8 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
 
+[Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/0150)
+
 [Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0200)
 
 [Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/0300)
@@ -25,8 +27,6 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 [Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/1200)
 
 [ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
-
-[Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
 
 [Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
 
