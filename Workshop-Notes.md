@@ -24,6 +24,9 @@
 
 [ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/ExtendScript-Debugging-For-CEP)
 
+# Building
+
+zxpBuild, build
 
 # Shared Service Modules: transparently call across divides into services provided in server, ExtendScript or CEP JavaScript code.
 – allow ExtendScript to call Node/JS functions
