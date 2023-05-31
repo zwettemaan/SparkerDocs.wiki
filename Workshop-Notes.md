@@ -1,28 +1,28 @@
-[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100-CEPSparker-and-UXPScriptSparker)
+[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
 
-[Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-UXPScriptSparker)
+[Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0200)
 
-[Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/Don't-copy-to-debug)
+[Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/0300)
 
-[ExtendScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/ExtendScript-Debugging)
+[ExtendScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/0400)
 
-[UXPScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/UXPScript-Debugging)
+[UXPScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/0500)
 
-[Logging](https://github.com/zwettemaan/SparkerDocs/wiki/Logging)
+[Logging](https://github.com/zwettemaan/SparkerDocs/wiki/0600)
 
-[Comments](https://github.com/zwettemaan/SparkerDocs/wiki/Comments)
+[Comments](https://github.com/zwettemaan/SparkerDocs/wiki/0700)
 
-[Constants and Configuration](https://github.com/zwettemaan/SparkerDocs/wiki/Constants-and-Configuration)
+[Constants and Configuration](https://github.com/zwettemaan/SparkerDocs/wiki/0800)
 
-[Namespacing Modules Reduce globals](https://github.com/zwettemaan/SparkerDocs/wiki/Namespacing-Modules-Reduce-globals)
+[Namespacing Modules Reduce globals](https://github.com/zwettemaan/SparkerDocs/wiki/0900)
 
-[DRY (Don’t Repeat Yourself)](https://github.com/zwettemaan/SparkerDocs/wiki/DRY-(Don%E2%80%99t-Repeat-Yourself))
+[DRY (Don’t Repeat Yourself)](https://github.com/zwettemaan/SparkerDocs/wiki/1000)
 
-[JSDoc, VSCode, TypeScript](https://github.com/zwettemaan/SparkerDocs/wiki/JSDoc,-VSCode,-TypeScript)
+[JSDoc, VSCode, TypeScript](https://github.com/zwettemaan/SparkerDocs/wiki/1100)
 
-[Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-CEPSparker)
+[Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/1200)
 
-[ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/ExtendScript-Debugging-For-CEP)
+[ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
 
 # Building
 
