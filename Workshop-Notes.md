@@ -1,4 +1,4 @@
-[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100_CEPSparker-and-UXPScriptSparker)
+[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100-CEPSparker-and-UXPScriptSparker)
 
 [Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-UXPScriptSparker)
 
