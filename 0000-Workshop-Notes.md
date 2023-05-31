@@ -1,3 +1,5 @@
+Preparation for the hands on session: https://coppieters.nz/?p=696
+
 [CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
 
 [Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0200)
