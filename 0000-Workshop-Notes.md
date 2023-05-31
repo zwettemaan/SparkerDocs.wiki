@@ -26,6 +26,10 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
 
+[Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
+
+[Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
+
 # Building
 
 zxpBuild, build
