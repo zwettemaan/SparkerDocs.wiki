@@ -10,3 +10,4 @@ var script = "var result = sqr(" + number + "); var stringResult = '' + result; 
 var csInterface = new CSInterface();
 csInterface.evalScript(script, function(result) { console.log(result) }); 
 ```
+
