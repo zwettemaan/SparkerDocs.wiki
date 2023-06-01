@@ -28,7 +28,7 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/1200)
 
-[ExtendScript Debugging For CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
+[Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
 
 [JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
 
