@@ -32,9 +32,7 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
 
-# Building
-
-zxpBuild, build
+[Building](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
 
 # Shared Service Modules: transparently call across divides into services provided in server, ExtendScript or CEP JavaScript code.
 – allow ExtendScript to call Node/JS functions
