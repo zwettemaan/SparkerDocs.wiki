@@ -34,8 +34,7 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Building](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
 
-# Shared Service Modules: transparently call across divides into services provided in server, ExtendScript or CEP JavaScript code.
-– allow server-based code running in an iframe to call ES functions
+[Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/1700)
 
 # Testing
 
