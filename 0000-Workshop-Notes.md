@@ -38,11 +38,13 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/1700)
 
+[Remote in CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1800)
+
 # Debug instrumentation
 
 # Remote in CEP
 
-Server-based panel UI for easy updating: move the UI code from locally stored ZXP into server-stored scripts. Run the panel UI from an iframe served from a remote host.
+
 
 Writing ExtendScript DLLs: how to easily enhance ExtendScript with C++.
 
