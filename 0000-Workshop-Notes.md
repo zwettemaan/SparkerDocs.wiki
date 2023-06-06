@@ -30,6 +30,8 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
 
+[Testing](https://github.com/zwettemaan/SparkerDocs/wiki/1350)
+
 [JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
 
 [Building](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
