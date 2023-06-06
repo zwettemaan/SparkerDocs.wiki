@@ -40,14 +40,3 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Remote in CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1800)
 
-# Debug instrumentation
-
-# Remote in CEP
-
-
-
-Writing ExtendScript DLLs: how to easily enhance ExtendScript with C++.
-
-```
-defaults write "com.adobe.indesign" NSAppSleepDisabled -bool YES
-```
