@@ -38,10 +38,6 @@ Preparation for the hands on session: https://coppieters.nz/?p=696
 
 [Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/1700)
 
-# Testing
-
-Test-driven code: write self-testing code
-
 # Debug instrumentation
 
 # Remote in CEP
