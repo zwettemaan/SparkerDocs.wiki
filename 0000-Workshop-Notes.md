@@ -1,8 +1,16 @@
 Preparation for the hands on session: https://coppieters.nz/?p=696
 
-[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
+I've tried to make this workshop useful both on a macroscopic and microscopic level. 
+
+Macroscopic because I'll talk about general principles and habits of software development that have served me well; these concepts are not tied to any particular language or environment.
+
+Microscopic because I'll also talk about the intricate details of the art of debugging CEP extensions.
+
+Independent of your own context, view this workshop like you would view a nature documentary: the intricate details of some of the chapters might not directly affect you, but the larger concepts should still be of interest.
 
 [Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/0150)
+
+[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
 
 [Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/0170)
 
