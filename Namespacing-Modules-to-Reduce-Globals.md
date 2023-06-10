@@ -1,5 +1,3 @@
-# Namespacing Modules to Reduce Globals
-
 To reduce the footprint in the global space, I use a namespacing approach. 
 
 Node.js and UXPScript also can use modules, but those do not work well in ExtendScript. 
