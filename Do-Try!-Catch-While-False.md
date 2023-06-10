@@ -1,5 +1,3 @@
-# Do Try! Catch While False
-
 I'll explain this by documenting my current 'method-scaffolding'.
 
 The scaffolding below is only partially rolled out in the meta-projects; most methods already have some of these aspects, but not necessarily all aspects of the following code.
