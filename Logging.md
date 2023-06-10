@@ -1,5 +1,3 @@
-# Logging
-
 Extensive logging infrastructure is a powerful tool when it comes to diagnosing and debugging. 
 
 Unless this is set up propery properly from the start of the project, it gets often dropped by the way-side. 
