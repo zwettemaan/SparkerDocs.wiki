@@ -1,5 +1,3 @@
-# ExtendScript Debugging
-
 Both meta-projects come with pre-made VSCode workspace files. 
 
 In VSCode, select _File - Open Workspace from File..._ and navigate into the ColoredTextFrames/VSCode directory, then open the `ColoredTextFrames.code-workspace` file. Trust the authors when asked the question.
