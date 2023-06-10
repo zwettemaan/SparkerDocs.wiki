@@ -22,7 +22,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [UXPScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/UXPScript-Debugging)
 
-[Logging](https://github.com/zwettemaan/SparkerDocs/wiki/0600)
+[Logging](https://github.com/zwettemaan/SparkerDocs/wiki/Logging)
 
 [Comments](https://github.com/zwettemaan/SparkerDocs/wiki/0700)
 
