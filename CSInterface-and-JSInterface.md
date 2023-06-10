@@ -1,6 +1,6 @@
-JSInterface is a separate component which I wrote a while ago to offer a counter-weight to what CSInterface is for CEP/JS.
+`JSInterface` is a separate component which I wrote a while ago to offer a counter-weight to what CSInterface is for CEP/JS.
 
-JSInterface allows ExtendScript to transparently call into the CEP/JS code using a mechanism that is very similar to how CSInterface works.
+`JSInterface` allows ExtendScript to transparently call into the CEP/JS code using a mechanism that is very similar to how CSInterface works.
 
 ## Sample Code
 
@@ -31,7 +31,7 @@ var script = "var result = Math.sqrt(" + number + "); var stringResult = '' + re
 SPRK.csInterface.evalScript(script, function(result) { console.log(result) }); 
 ```
 
-In CEPSparker, there is a global `csInterface` object stashed into the main namespace.
+In CEPSparker, there is a global `CSInterface` object stashed into the main namespace.
 
 E.g. if the namespace is the default `SPRK`, you can use `SPRK.csInterface` and avoid having to create a new `CSInterface` object.
 
@@ -79,8 +79,8 @@ SPRK.csInterface.evalScript(script, function(engineName) {
 
 # JSInterface
 
-JSInterface is the other side of the coin: you can formulate a script in ExtendScript and execute it in the CEP/JS context.
+`JSInterface` is the other side of the coin: you can formulate a script in ExtendScript and execute it in the CEP/JS context.
 
-In order for JSInterface to work, the panel must be loaded - we cannot call JSInterface from a standalone ExtendScript, because there is no-one 'on the other end'.
+In order for `JSInterface` to work, the panel must be loaded - we cannot call `JSInterface` from a standalone ExtendScript, because there is no-one 'on the other end'.
 
-JSInterface is implemented as Node.js module. CEP/JS supports the use of Node.js modules, and modules can be installed via `npm`.
+`JSInterface` is implemented as Node.js module. CEP/JS supports the use of Node.js modules, and modules can be installed via `npm`.
