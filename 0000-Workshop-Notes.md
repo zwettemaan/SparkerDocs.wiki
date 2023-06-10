@@ -40,7 +40,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Testing](https://github.com/zwettemaan/SparkerDocs/wiki/1350)
 
-[JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/1400)
+[JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/CSInterface-and-JSInterface)
 
 [Building](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
 
