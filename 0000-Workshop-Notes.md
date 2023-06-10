@@ -44,7 +44,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Building](https://github.com/zwettemaan/SparkerDocs/wiki/Building)
 
-[Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/1700)
+[Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/Shared-Service-Modules)
 
 [Remote in CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1800)
 
