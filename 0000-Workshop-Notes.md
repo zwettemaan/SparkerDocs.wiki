@@ -14,7 +14,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/Do-Try!-Catch-While-False)
 
-[Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0200)
+[Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-UXPScriptSparker)
 
 [Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/0300)
 
