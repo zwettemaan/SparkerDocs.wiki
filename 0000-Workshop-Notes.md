@@ -28,7 +28,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Constants and Configuration](https://github.com/zwettemaan/SparkerDocs/wiki/Constants-and-Configuration)
 
-[Namespacing Modules Reduce globals](https://github.com/zwettemaan/SparkerDocs/wiki/0900)
+[Namespacing Modules Reduce globals](https://github.com/zwettemaan/SparkerDocs/wiki/Namespacing-Modules-to-Reduce-Globals)
 
 [DRY (Don’t Repeat Yourself)](https://github.com/zwettemaan/SparkerDocs/wiki/1000)
 
