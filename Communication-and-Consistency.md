@@ -1,5 +1,3 @@
-# Communication and Consistency
-
 Two recommendations:
 - a consistent coding style
 - use a source code control system
