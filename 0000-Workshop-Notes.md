@@ -8,7 +8,7 @@ Microscopic because I'll also talk about the intricate details of the art of deb
 
 Independent of your own context, view this workshop like you would view a nature documentary: the intricate details of some of the chapters might not directly affect you, but the larger concepts should still be of interest.
 
-[Communication and Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/0150)
+[Communication and Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/Communication-and-Consistency)
 
 [CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
 
