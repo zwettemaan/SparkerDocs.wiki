@@ -1,5 +1,3 @@
-# CEPSparker and UXPScriptSparker
-
 These are two meta-projects. 
 
 `CEPSparker` is the older one, aimed at CEP/JS/ExtendScript and does not have all latest the bells and whistles. 
