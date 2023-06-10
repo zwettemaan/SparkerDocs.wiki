@@ -11,3 +11,5 @@ The code in each of these API calls will call into the mockRouter. The mockRoute
 If the implementation of the API belongs in either JavaScript or ExtendScript, it is serviced there. The other side will call 'across'.
 
 This allows ExtendScript code to transparently call APIs that might be layered on top of REST-like web-based APIs.
+
+The `CEPSparker` framework contains a sample code for this: select the `XAPIDemo` from the `STARTERCODE` popup.
