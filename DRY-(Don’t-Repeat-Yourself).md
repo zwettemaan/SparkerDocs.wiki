@@ -1,5 +1,3 @@
-# DRY (Don’t Repeat Yourself)
-
 In my opinion, DRY is a soft recommendation, but not a rule. Sometimes repeating oneself is a good thing - but it has to be consciously considered and decided. Copy-paste code is most often a bad thing, but some repetitious code might be OK.
 
 In this case I am thinking of code sharing between UXPScript/ExtendScript/CEP/Node
