@@ -36,7 +36,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-CEPSparker)
 
-[Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
+[Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/Debugging-CEP)
 
 [Testing](https://github.com/zwettemaan/SparkerDocs/wiki/1350)
 
