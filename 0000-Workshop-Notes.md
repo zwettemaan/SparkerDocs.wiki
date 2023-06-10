@@ -20,7 +20,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [ExtendScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/ExtendScript-Debugging)
 
-[UXPScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/0500)
+[UXPScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/UXPScript-Debugging)
 
 [Logging](https://github.com/zwettemaan/SparkerDocs/wiki/0600)
 
