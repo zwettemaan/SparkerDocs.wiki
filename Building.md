@@ -1,5 +1,3 @@
-# Building
-
 Both `UXPScriptSparker` and `CEPSparker` provide build scripts. 
 
 These scripts will build a distributable .zip file with a release version of the project.
