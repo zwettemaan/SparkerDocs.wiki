@@ -34,7 +34,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [JSDoc, VSCode, TypeScript](https://github.com/zwettemaan/SparkerDocs/wiki/JSDoc,-VSCode,-TypeScript)
 
-[Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/1200)
+[Hands On CEPSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-CEPSparker)
 
 [Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1300)
 
