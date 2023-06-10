@@ -42,7 +42,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/CSInterface-and-JSInterface)
 
-[Building](https://github.com/zwettemaan/SparkerDocs/wiki/1500)
+[Building](https://github.com/zwettemaan/SparkerDocs/wiki/Building)
 
 [Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/1700)
 
