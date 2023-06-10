@@ -24,7 +24,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Logging](https://github.com/zwettemaan/SparkerDocs/wiki/Logging)
 
-[Comments](https://github.com/zwettemaan/SparkerDocs/wiki/0700)
+[Comments](https://github.com/zwettemaan/SparkerDocs/wiki/Comments)
 
 [Constants and Configuration](https://github.com/zwettemaan/SparkerDocs/wiki/0800)
 
