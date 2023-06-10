@@ -38,7 +38,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Debugging CEP](https://github.com/zwettemaan/SparkerDocs/wiki/Debugging-CEP)
 
-[Testing](https://github.com/zwettemaan/SparkerDocs/wiki/1350)
+[Testing](https://github.com/zwettemaan/SparkerDocs/wiki/Testing)
 
 [JSInterface](https://github.com/zwettemaan/SparkerDocs/wiki/CSInterface-and-JSInterface)
 
