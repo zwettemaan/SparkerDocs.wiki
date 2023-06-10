@@ -46,5 +46,5 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Shared Service Modules](https://github.com/zwettemaan/SparkerDocs/wiki/Shared-Service-Modules)
 
-[Remote in CEP](https://github.com/zwettemaan/SparkerDocs/wiki/1800)
+[Remote in CEP](https://github.com/zwettemaan/SparkerDocs/wiki/Remote-CEP)
 
