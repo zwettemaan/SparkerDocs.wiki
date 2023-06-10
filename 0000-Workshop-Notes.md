@@ -16,7 +16,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/Hands-On-UXPScriptSparker)
 
-[Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/0300)
+[Don't Copy to Debug](https://github.com/zwettemaan/SparkerDocs/wiki/Don't-Copy-to-Debug)
 
 [ExtendScript Debugging](https://github.com/zwettemaan/SparkerDocs/wiki/0400)
 
