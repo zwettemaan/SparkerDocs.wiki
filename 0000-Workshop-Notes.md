@@ -12,7 +12,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/CEPSparker-and-UXPScriptSparker)
 
-[Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/0170)
+[Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/Do-Try!-Catch-While-False)
 
 [Hands On UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0200)
 
