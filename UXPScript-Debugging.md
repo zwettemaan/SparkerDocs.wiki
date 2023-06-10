@@ -1,5 +1,3 @@
-# UXPScript Debugging
-
 UXPScript debugging for InDesign is done by using the _Adobe UXP Developer Tool_. 
 
 Launch InDesign, then launch the tool, and click _Debug_. 
