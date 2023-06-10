@@ -1,5 +1,3 @@
-# Remote CEP
-
 Server-based panel UI for easy updating: move the UI code from locally stored ZXP into server-stored scripts. Run the panel UI from an iframe served from a remote host.
 
 Example: use CEPSparker and create a new project using the IFrameUIServer starter code
