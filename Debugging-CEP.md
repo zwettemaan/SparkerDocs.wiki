@@ -1,5 +1,3 @@
-# Debugging CEP
-
 This is where it gets complicated. Consider a fully functioning CEP panel. 
 
 Under the hood, there are _two_ engines at work. 
