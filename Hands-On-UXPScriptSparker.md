@@ -1,5 +1,3 @@
-# Hands On UXPScriptSparker
-
 Make a copy of the `UXPScriptSparker` folder and give it a new descriptive name (e.g. `ColoredTextFrames`).
 
 Open the `ColoredTextFrames` folder in Explorer or Finder.
