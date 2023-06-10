@@ -30,7 +30,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Namespacing Modules Reduce globals](https://github.com/zwettemaan/SparkerDocs/wiki/Namespacing-Modules-to-Reduce-Globals)
 
-[DRY (Don’t Repeat Yourself)](https://github.com/zwettemaan/SparkerDocs/wiki/1000)
+[DRY (Don’t Repeat Yourself)](https://github.com/zwettemaan/SparkerDocs/wiki/DRY-(Don%E2%80%99t-Repeat-Yourself))
 
 [JSDoc, VSCode, TypeScript](https://github.com/zwettemaan/SparkerDocs/wiki/1100)
 
