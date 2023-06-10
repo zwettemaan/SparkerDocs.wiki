@@ -2,6 +2,10 @@ JSInterface is a separate component which I wrote a while ago to offer a counter
 
 JSInterface allows ExtendScript to transparently call into the CEP/JS code using a mechanism that is very similar to how CSInterface works.
 
+## Sample Code
+
+There is an example starter project embedded in CEPSparker: select `JSInterfaceDemo` from the `STARTERCODE` dropdown.
+
 ## CSInterface
 
 From CEP/JS you can call into ExtendScript, e.g.
