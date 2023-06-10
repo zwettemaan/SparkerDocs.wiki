@@ -10,7 +10,7 @@ Independent of your own context, view this workshop like you would view a nature
 
 [Communication and Consistency](https://github.com/zwettemaan/SparkerDocs/wiki/Communication-and-Consistency)
 
-[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/0100)
+[CEPSparker and UXPScriptSparker](https://github.com/zwettemaan/SparkerDocs/wiki/CEPSparker-and-UXPScriptSparker)
 
 [Do Try! Catch While False](https://github.com/zwettemaan/SparkerDocs/wiki/0170)
 
