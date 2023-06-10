@@ -1,8 +1,6 @@
-# Shared Service Modules
+The way this works is to first create a switchboard.
 
-I don't have a sample in CEPSparker, but the way this works is to first create a switchboard.
-
-I called it the 'mockRouter'.
+I called it the _mockRouter_.
 
 At the top level, I define a bunch of APIs; for example using the error-first callback convention.
 
