@@ -12,7 +12,7 @@ You can often make your editor or IDE help with this.
 
 (I personally don't do it; I prefer using 'naked' IDEs so I need minimal setup to break in a new computer.)
 
-If you don't like the coding style I've used in either of the two meta-projects ([CEPSparker](https://github.com/zwettemaan/CEPSparker) and UXPScriptSparker), you can easily adjust them to make them follow your own conventions: all you need to do is tackle the template code in the `Templates` folder of the projects.
+If you don't like the coding style I've used in either of the two meta-projects ([CEPSparker](https://github.com/zwettemaan/CEPSparker) and [UXPScriptSparker](https://github.com/zwettemaan/UXPScriptSparker)), you can easily adjust them to make them follow your own conventions: all you need to do is tackle the template code in the `Templates` folder of the projects.
 
 # Coding Style Used
 
