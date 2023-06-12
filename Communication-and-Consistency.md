@@ -34,16 +34,16 @@ If the receiver of my code prefers tabs instead of spaces, their editor should a
 
 ## JavaScript K&R indentation or Allman style.
 
-I always add the {} - won't omit them even if I could. You'll not find
+I always add the {} - won't omit them even if I could. You won't find
 ```
 if (something)
    something
 ```
-or even
+nor
 ```
 if (something) something
 ```
-but always
+but instead I'll always:
 ```
 if (something) {
    something
@@ -115,11 +115,19 @@ but I think that's not cool. By breaking it up and spelling it out, I can step t
 
 Space it out and guide the reader's eye. Aim for visual patterns so problems are easier to spot on visual inspection.
 
-Example:
+Break up long lines and use spacing to explain operator precedence.
+
+Example 1:
 
 https://github.com/zwettemaan/InDesignBrot/blob/main/InDesignBrot_helpers/shared/tweakableSettings.js
 
 I'll align `=` in constants, I'll order things alphabetically, and will often treat code like a 'poor man's spreadsheet' by aligning corresponding elements on subsequent lines.
+
+Example 2:
+
+https://github.com/zwettemaan/InDesignBrot/blob/088b84520f1cfbfbfa1f44f98f53148bac1c6d05/InDesignBrot_helpers/jsx/utils.jsx#L108
+
+This is a one-liner, but by spreading it over many lines, it should be understandable in the blink of an eye.
 
 ## Catch the return value into a variable
 
