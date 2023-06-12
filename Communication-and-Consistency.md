@@ -24,7 +24,7 @@ General take is:
 
 My own basic style is:
 
-- Spaces, no tabs, 4 spaces per indent
+## Spaces, no tabs, 4 spaces per indent
 
 That way, code formats OK independent of any editor tab settings.
 
@@ -32,7 +32,7 @@ I hate it when someone uses tabs and their tab setting is not the same as mine, 
 
 If the receiver of my code prefers tabs instead of spaces, their editor should allow them to easily convert over to their favorite tab setting.
 
-- JavaScript K&R indentation or Allman style.
+## JavaScript K&R indentation or Allman style.
 
 I always add the {} - won't omit them even if I could. You'll not find
 ```
@@ -57,7 +57,7 @@ if (something)
 }
 ```
 
-- Do Try! Catch While False, or coming down the ladder
+## Do Try! Catch While False, or coming down the ladder
 
 Avoid nested code that marches off to the right of the screen; flatten to the left. 
 
@@ -71,7 +71,7 @@ https://github.com/zwettemaan/InDesignBrot/blob/088b84520f1cfbfbfa1f44f98f53148b
 
 Notice how there is a bunch of `if` which all use `break` to 'fall off the ladder' if the method can be short-circuited or if data provided is not what the method expects.
 
-- One return per method
+## One return per method
 
 Confidently debugger breaks on the last line of the method. 
 
@@ -79,7 +79,7 @@ When I am exploring code with a debugger, I like to be able to inspect the retur
 
 Because I never use a `return` in the middle of a method, only at the end, I am able to put a breakpoint there and inspect the `retVal` variable.
 
-- Exceptions are exceptional: avoid throwing as much as possible. Handle the exceptions close to their origin.
+## Exceptions are exceptional: avoid throwing as much as possible. Handle the exceptions close to their origin.
 
 Use exceptions to handle things you did not think of. 
 
@@ -97,7 +97,7 @@ Because of this, I can make use of the debugger's 'break on caught exception': e
 
 I find being able to 'break on caught exception' to be very powerful, but it only works if exceptions are truly exceptional.
 
-- Break down complex expressions and name the intermediate results to help explain what's going on.
+## Break down complex expressions and name the intermediate results to help explain what's going on.
 
 No `((x++)-(++x[y-2]))&&(p|q)` which takes time to decipher. Spell it out!
 
@@ -111,7 +111,7 @@ retVal = retVal + UXES.toHex(Math.round(Math.random() * 65536),4);
 ```
 but I think that's not cool. By breaking it up and spelling it out, I can step through it, inspect intermediates, and the code becomes easier to grok.
 
-- Whitespace is the most important character
+## Whitespace is the most important character
 
 Space it out and guide the reader's eye. Aim for visual patterns so problems are easier to spot on visual inspection.
 
@@ -121,23 +121,37 @@ https://github.com/zwettemaan/InDesignBrot/blob/main/InDesignBrot_helpers/shared
 
 I'll align `=` in constants, I'll order things alphabetically, and will often treat code like a 'poor man's spreadsheet' by aligning corresponding elements on subsequent lines.
 
-- Catch the return value into a variable
+## Catch the return value into a variable
 
 So you can inspect it before returning.
 
-- Defensive coding
+This goes together with the 'one return per method, at the end of the method'
+
+I often call the return value `retVal` and will only assign to it near the end of the method, once the desired result has been calculated.
+
+Example:
+
+https://github.com/zwettemaan/InDesignBrot/blob/088b84520f1cfbfbfa1f44f98f53148bac1c6d05/InDesignBrot_helpers/shared/utils.js#L47
+
+Here, the result is first stored in the variable `clone`. Then I explicitly assign `clone` to `retVal`. 
+
+`retVal` is initialized at the start of the method with the default value I want to return when things go wrong.
+
+Note that I explicitly set `retVal` to `undefined`. That is not necessary - it's automatically initialized to `undefined` already, but I do it for the sake of the human reader of the code, to make it clear: "the default return value is `undefined`".
+
+## Defensive coding
 
 Check for anything that could fail, even the 'this will not happen' and emit logging info. Try to fail gracefully.
 
-- Avoid comments (except documentation)
+## Avoid comments (except documentation)
 
 Restructure the code to become crystal-clear. 
 
 Don't leave commented-out code. Use the features of the source code control system to resurrect old code.
 
-- Untangle and separate concerns.
+## Untangle and separate concerns.
 
-# Side notes
+## Side notes
 
 The programming language used might have some influence on your coding style. 
 
