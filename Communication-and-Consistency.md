@@ -24,43 +24,102 @@ General take is:
 
 My own basic style is:
 
-- Spaces, no tabs
+- Spaces, no tabs, 4 spaces per indent
 
-That way, code formats OK independent of anyone's tab settings.
+That way, code formats OK independent of any editor tab settings.
+
+I hate it when someone uses tabs and their tab setting is not the same as mine, the code gets all jumbled. By using spaces, the formatting of the code is stable independent of the tab settings of the editor at hand.
+
+If the receiver of my code prefers tabs instead of spaces, their editor should allow them to easily convert over to their favorite tab setting.
 
 - JavaScript K&R indentation or Allman style.
 
-Always add the {} - don't omit them even if you could. No
+I always add the {} - won't omit them even if I could. You'll not find
 ```
 if (something)
    something
 ```
-always
+or even
+```
+if (something) something
+```
+but always
 ```
 if (something) {
+   something
+}
+```
+or
+```
+if (something) 
+{
    something
 }
 ```
 
 - Do Try! Catch While False, or coming down the ladder
 
-Avoid nested code that marches off to the right of the screen; flatten to the left. Consistent method scaffolding. Test preconditions
+Avoid nested code that marches off to the right of the screen; flatten to the left. 
+
+Consistent method scaffolding. 
+
+Test preconditions
+
+An example:
+
+https://github.com/zwettemaan/InDesignBrot/blob/088b84520f1cfbfbfa1f44f98f53148bac1c6d05/InDesignBrot_helpers/shared/utils.js#L7
+
+Notice how there is a bunch of `if` which all use `break` to 'fall off the ladder' if the method can be short-circuited or if data provided is not what the method expects.
 
 - One return per method
 
-Confidently debugger breaks on the last line of the method
+Confidently debugger breaks on the last line of the method. 
+
+When I am exploring code with a debugger, I like to be able to inspect the return value. 
+
+Because I never use a `return` in the middle of a method, only at the end, I am able to put a breakpoint there and inspect the `retVal` variable.
 
 - Exceptions are exceptional: avoid throwing as much as possible. Handle the exceptions close to their origin.
 
-Use exceptions to handle things you did not think of
+Use exceptions to handle things you did not think of. 
+
+The longer the distance (i.e. number of call levels) between the cause of the exception and the handling of the exception, the lower the odds it can be handled sensibly. 
+
+I expect my code to rarely or never throw: I'll do my best to handle any incorrect data by normal verification (`if`). 
+
+If my code throws, it's nearly always some condition I've overlooked or forgotten.
+
+I'll then adjust my code to avoid this exception from happening again.
+
+I always handle the exception in the method where it occurs, and then use a standard return-value mechanism to report back to the caller.
+
+Because of this, I can make use of the debugger's 'break on caught exception': even though the exception is caught, I know it should not have occurred, and I want to see it and fix the code. 
+
+I find being able to 'break on caught exception' to be very powerful, but it only works if exceptions are truly exceptional.
 
 - Break down complex expressions and name the intermediate results to help explain what's going on.
 
 No `((x++)-(++x[y-2]))&&(p|q)` which takes time to decipher. Spell it out!
 
+Example:
+
+https://github.com/zwettemaan/InDesignBrot/blob/088b84520f1cfbfbfa1f44f98f53148bac1c6d05/InDesignBrot_helpers/shared/utils.js#L182
+
+This whole thing could be written as a one-liner
+```
+retVal = retVal + UXES.toHex(Math.round(Math.random() * 65536),4);
+```
+but I think that's not cool. By breaking it up and spelling it out, I can step through it, inspect intermediates, and the code becomes easier to grok.
+
 - Whitespace is the most important character
 
 Space it out and guide the reader's eye. Aim for visual patterns so problems are easier to spot on visual inspection.
+
+Example:
+
+https://github.com/zwettemaan/InDesignBrot/blob/main/InDesignBrot_helpers/shared/tweakableSettings.js
+
+I'll align `=` in constants, I'll order things alphabetically, and will often treat code like a 'poor man's spreadsheet' by aligning corresponding elements on subsequent lines.
 
 - Catch the return value into a variable
 
